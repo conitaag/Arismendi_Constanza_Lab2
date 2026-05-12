@@ -35,11 +35,11 @@ print("1. Define la variable simbólica r y encuentra las raíces de la ecuació
 print("d1r**2 + (d2 + d3)r + d4 = 0")
 discriminante=((d2+d3)**2)-(4*d1*d4)
 if discriminante>0:
-    print("Como el discriminante es", discriminante  ," las raicez son reales distintas")
+    print("Como el discriminante es", discriminante  ," las raices son reales distintas")
 if discriminante<0:
-    print("Como el discriminante es ", discriminante  ," las raicez son complejas")
+    print("Como el discriminante es ", discriminante  ," las raices son complejas")
 if discriminante==0:
-    print("Como el discriminante es ", discriminante  ," las raicez son reales repetidas")
+    print("Como el discriminante es ", discriminante  ," las raices son reales repetidas")
 
 print("discriminante",discriminante)
 r1=(-(d2+d3)-sqrt(discriminante))/(2*d1)
@@ -113,11 +113,11 @@ c=9
 discriminante=(b**2)-(4*a*c)
 print(discriminante)
 if discriminante>0:
-    print("Como el discriminante es", discriminante  ," las raicez son reales distintas")
+    print("Como el discriminante es", discriminante  ," las raices son reales distintas")
 if discriminante<0:
-    print("Como el discriminante es ", discriminante  ," las raicez son complejas")
+    print("Como el discriminante es ", discriminante  ," las raices son complejas")
 if discriminante==0:
-    print("Como el discriminante es ", discriminante  ," las raicez son reales repetidas")
+    print("Como el discriminante es ", discriminante  ," las raices son reales repetidas")
 r1=(-(b)-sqrt(discriminante))/(2*a)
 real1=re(r1)
 imaginaria1=im(r1)
